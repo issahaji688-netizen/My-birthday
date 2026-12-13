@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Issa 🎂</title>
+<style>
+body{margin:0;background:#0f0f1e;color:white;text-align:center;font-family:Arial,sans-serif;overflow:hidden}
+h1{font-size:50px;margin-top:80px;color:#ffd700}
+h2{font-size:28px}
+p{font-size:20px}
+.btn{background:#ff4081;color:white;padding:15px 30px;border-radius:30px;font-size:20px;border:none;cursor:pointer}
+.balloon{font-size:60px;position:absolute;animation:float 3s infinite}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-20px)}100%{transform:translateY(0)}}
+</style>
+</head>
+<body>
+<div class="balloon" style="left:10%;top:20%">🎈</div>
+<div class="balloon" style="right:10%;top:20%">🎈</div>
+<div class="balloon" style="left:20%;bottom:10%">🎁</div>
+<div class="balloon" style="right:20%;bottom:10%">🎁</div>
+
+<h1>🎂 Happy Birthday Issa! 🎂</h1>
+<h2>27th March 2005</h2>
+<p>Today is a special day because a legend was born! ✨</p>
+<p>Wishing you long life, success, happiness and many more years to come.</p>
+<p>Stay blessed, stay strong, stay you! 👑</p>
+<br>
+<button class="btn" onclick="alert('Happy Birthday Issa! 🎉 We love you!')">Click Here 🎉</button>
+<br><br>
+<p>Made with ❤️ for Issa</p>
+
+<script>
+for(let i=0;i<50;i++){
+let c=document.createElement('div');
+c.innerHTML='🎉';c.style.position='absolute';c.style.left=Math.random()*100+'%';c.style.top=Math.random()*100+'%';c.style.fontSize='25px';
+document.body.appendChild(c);
+}
+</script>
+</body>
+</html>
