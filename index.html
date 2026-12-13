@@ -3,63 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Happy Birthday Issa 👑</title>
+<title>Happy Birthday Issa</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#000;color:#fff;font-family:'Segoe UI',Arial,sans-serif;text-align:center;overflow-x:hidden}
-.hero{min-height:100vh;background:radial-gradient(circle at top,#2b1a00,#000 70%);padding:40px 20px}
-.gold{color:#FFD700;font-size:55px;text-shadow:0 0 20px #FFD700,0 0 40px #ffaa00}
-.subtitle{font-size:24px;color:#ff4081;margin:10px 0}
-.date{background:#FFD700;color:#000;display:inline-block;padding:8px 25px;border-radius:30px;font-weight:bold;font-size:18px;margin:15px 0}
-.card{background:rgba(255,255,255,0.08);border:1px solid #FFD700;border-radius:20px;max-width:650px;margin:30px auto;padding:30px;text-align:left;line-height:1.8;font-size:18px}
-.card h3{color:#FFD700;text-align:center;margin-bottom:15px;font-size:26px}
-.cake{font-size:100px;animation:bounce 1.5s infinite}
-@keyframes bounce{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
-.btn{background:linear-gradient(45deg,#FFD700,#ff4081);color:#fff;padding:16px 35px;border:none;border-radius:30px;font-size:20px;font-weight:bold;cursor:pointer;margin-top:20px}
-.wish{font-size:16px;color:#ccc;margin-top:10px}
-.confetti{position:fixed;top:-20px;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+body{margin:0;background:#0a0a0a;color:#fff;font-family:Arial,sans-serif;text-align:center}
+.top{padding:50px 20px}
+h1{font-size:55px;letter-spacing:3px;margin:10px 0}
+h1 span{color:#00ff88}
+.date{font-size:20px;color:#aaa;letter-spacing:2px}
+.box{background:#111;border-left:5px solid #00ff88;max-width:600px;margin:30px auto;padding:25px;text-align:left;line-height:1.9;font-size:18px;border-radius:10px}
+.box b{color:#00ff88}
+.numbers{display:flex;justify-content:center;gap:15px;margin:20px 0}
+.numbers div{background:#1a1a1a;padding:15px 20px;border-radius:10px}
+.numbers div b{font-size:28px;color:#00ff88;display:block}
+.numbers div span{font-size:12px;color:#aaa}
+.btn{background:#00ff88;color:#000;padding:15px 35px;border:none;border-radius:8px;font-size:18px;font-weight:bold;cursor:pointer}
+.footer{color:#666;margin:30px 0}
 </style>
 </head>
 <body>
 
-<div class="hero">
-<div class="cake">🎂</div>
-<h1 class="gold">HAPPY BIRTHDAY<br>ISSA 👑</h1>
-<p class="subtitle">The King Was Born On This Day!</p>
-<div class="date">27 MARCH 2005</div>
+<div class="top">
+<p style="font-size:40px">👑</p>
+<h1>HAPPY BIRTHDAY<br><span>ISSA</span></h1>
+<p class="date">27 MARCH 2005</p>
 
-<div class="card">
-<h3>✨ A Message For You ✨</h3>
-<p>
-Happy Birthday, Issa! Today is not just an ordinary day. Today is the day the world received one of its greatest gifts. On 27th March 2005, a legend, a king, a true brother and a real one was born.
-<br><br>
-Issa, you are more than just a name. You are a story of strength, of courage, of loyalty and of love. You have been through a lot, you have smiled through pain, you have stood strong when life tried to break you, and you are still here - stronger, wiser and greater than ever before.
-<br><br>
-On this special day, I pray for you. I pray that Allah blesses you with long life, good health, endless happiness, success in everything you touch, money that never ends, and a future brighter than the sun. May every dream you have come true. May every tear turn into laughter. May every struggle turn into victory.
-<br><br>
-You are loved by many, respected by all, and remembered by everyone who knows you. You are the kind of person who makes every place better just by being there. Your smile is a blessing, your heart is pure gold, and your soul is truly beautiful.
-<br><br>
-So today, we celebrate YOU. We celebrate your life, your journey, your growth, and your future. Keep shining, keep winning, keep smiling. The world is yours, King!
-<br><br>
-<b>Happy 21st Birthday, Issa! Welcome to greatness. This is your year. This is your time. This is your season. 👑🎉</b>
-</p>
+<div class="numbers">
+<div><b>21</b><span>YEARS</span></div>
+<div><b>01</b><span>KING</span></div>
+<div><b>100%</b><span>REAL ONE</span></div>
 </div>
 
-<button class="btn" onclick="alert('Happy Birthday Issa! We love you so much! 🎉👑')">TAP HERE FOR A SURPRISE 🎁</button>
-<p class="wish">Made with Love ❤️ | For Issa Only | 27.03.2005</p>
-<p class="wish">🎈🎉🎂🎁✨👑🎈🎉🎂🎁✨</p>
+<div class="box">
+<p><b>Happy Birthday Issa.</b></p>
+<p>Today is your day. 27 March 2005 is the day a real man was born.</p>
+<p>Issa, you are a strong man. A man of respect. A man who never gives up. You have been through hard times, but you are still standing. That is what makes you different.</p>
+<p>On this birthday, I wish you:</p>
+<p>✅ Long Life & Good Health<br>
+✅ Money & Success<br>
+✅ Respect Everywhere You Go<br>
+✅ A Bright Future</p>
+<p>Keep pushing. Keep working. Keep winning. Your time is now. This is your year, brother.</p>
+<p><b>Happy Birthday, King Issa. Stay Real. Stay Strong.</b></p>
 </div>
 
-<script>
-const emojis=['🎉','🎈','✨','🎁','👑','💛','⭐'];
-for(let i=0;i<60;i++){
-let s=document.createElement('div');
-s.className='confetti';s.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
-s.style.left=Math.random()*100+'vw';s.style.fontSize=(Math.random()*20+15)+'px';
-s.style.animationDuration=(Math.random()*3+2)+'s';s.style.animationDelay=(Math.random()*3)+'s';
-document.body.appendChild(s);
-}
-</script>
+<button class="btn" onclick="alert('Happy Birthday Issa! Stay Strong King!')">HAPPY BIRTHDAY 🎉</button>
+<p class="footer">ISSA • 27.03.2005 • THE KING</p>
+</div>
+
 </body>
 </html>
